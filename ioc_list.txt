@@ -1,0 +1,3 @@
+192.168.1.250   # Source Attacker IP
+Brute Force     # Tactic
+T1110           # MITRE Technique: Brute Force
